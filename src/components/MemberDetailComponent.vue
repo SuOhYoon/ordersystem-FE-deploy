@@ -35,7 +35,7 @@ import axios from 'axios';
     async created(){
       try{
         if(this.isMyPage){
-          const response = await axios.get(`${process.env.VUE_APP_API_BASE_URL}/member/myinfo`);
+          const response = await axios.get(`${process.env.VUE_APP_API_BASE_URL}/member/myInfo`);
           this.member = getResultData(response);
         }else{
           const memberId = this.$route.params.memberId;
